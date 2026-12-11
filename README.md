@@ -1,0 +1,1 @@
+# adhya-fancy-store-application
